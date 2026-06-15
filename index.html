@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<link rel="icon" href="img-mango/g.png">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bachimangos</title>
+
+<style>
+
+ .menu-modulos {
+            background-color:  #FFE082; 
+            color: white;
+            padding: 15px 20px;
+            font-size: 22px;
+            font-weight: bold;
+            cursor: pointer;
+            margin: 20px 0;
+            border-radius: 5px;
+            user-select: none;
+        }
+
+  .lista-paginas {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    background-color: #f0f0f0;
+    border-radius: 0 0 5px 5px;
+    display: none;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.lista-paginas li {
+    padding: 12px 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+.lista-paginas li a {
+    text-decoration: none;
+    color: #003366;
+    font-size: 18px;
+    display: block;
+}
+
+.lista-paginas li:hover {
+    background-color: #e0e7ff;
+}
+
+.mostrar {
+    display: block;
+}
+
+
+
+
+
+body {
+    margin: 0;
+background-color:#FFFDE7;
+    font-family: 'Segoe UI', sans-serif;
+   
+}
+
+header {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url("img-mango/b.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 120px 20px;
+}
+
+nav {
+    background: navy;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+/section {
+    padding: 20px;
+}
+
+/
+table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+
+th {
+    background: navy;
+    color: white;
+}
+
+
+
+.slides {
+
+    display: flex;
+
+    width: 300%;
+
+    animation: slide 12s infinite;
+
+}
+
+.slides img {
+
+    width: 100%;
+
+    height: 300px;
+
+    object-fit: contain;
+
+}
+
+@keyframes slide {
+
+    0% { margin-left: 0; }
+
+    30% { margin-left: 0; }
+
+    35% { margin-left: -100%; }
+
+    65% { margin-left: -100%; }
+
+    70% { margin-left: -200%; }
+
+    100% { margin-left: -200%; }
+
+}
+
+
+
+
+ footer {
+            background: #4CAF50;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+</style>
+</head>
+
+<body>
+
+
+<header class="hero">
+
+    
+    <div class="contenido-header">
+        <center><h1>Bachimangos</h1></center>
+        <p>Innovando con el sabor natural del mango 🥭</p>
+    </div>
+
+
+</header>
+
+
+<center><H2 STYLE="COLOR: #4CAF50;"><I>Bienvenidos</I></H2></center>
+Bachimangos es un proyecto creado por alumnos con el propósito de aprovechar la gran cantidad de árboles de mango que existen en nuestra institución. A partir de este recurso natural, surgió la idea de elaborar diferentes productos a base de mango, ofreciendo una alternativa innovadora que promueve el emprendimiento estudiantil y el aprovechamiento responsable de los recursos disponibles.
+<p>
+En esta página web podrás conocer nuestros productos, su elaboración y los beneficios de este proyecto. Bachimangos busca demostrar cómo una idea sencilla puede transformarse en una oportunidad para desarrollar habilidades, fomentar el trabajo en equipo y generar propuestas que beneficien a la comunidad escolar.
+
+<center><img src="img-mango/a.jpg" height=200 width=350></center>
+
+
+
+<center><H2 STYLE="COLOR: #4CAF50;"><I>Nuestros árboles de mango</I></H2></center>
+
+Los árboles de mango forman parte importante de nuestro plantel y han estado presentes durante varios años, proporcionando sombra, belleza natural y una gran cantidad de frutos cada temporada. Gracias a ellos surgió la idea de crear el proyecto Bachimangos, buscando aprovechar de manera responsable este recurso natural.
+<p>
+Cada año, estos árboles producen numerosos mangos de excelente calidad, ricos en vitaminas y nutrientes. Por ello, los alumnos identificaron una oportunidad para transformar este fruto en diversos productos que pudieran ser disfrutados por la comunidad escolar.
+<p>
+A continuación, se muestran algunas imágenes de los árboles de mango que se encuentran en nuestro plantel, los cuales son la base de nuestro proyecto emprendedor.
+<p>
+
+
+
+
+<img src="img-mango/c.jpg" height=300 width=200>
+<img src="img-mango/d.jpg" height=300 width=200>
+<img src="img-mango/e.jpg" height=300 width=200>
+<img src="img-mango/f.jpg" height=300 width=200>
+
+<p>
+
+<center><H2 STYLE="COLOR: #4CAF50;"><I>Explora nuestro proyceto</I></H2></center>
+
+Te invitamos a conocer más sobre Bachimangos a través de las siguientes secciones. Descubre nuestros productos elaborados a base de mango, aprende sobre los beneficios nutricionales de esta fruta, observa imágenes relacionadas con nuestro proyecto y conoce las capacitaciones que contribuyeron a su desarrollo.
+
+
+<div class="menu-modulos" onclick="desplegarModulos()">
+    Módulos ▼
+</div>
+
+<ul class="lista-paginas" id="listapaginas">
+    <li><a href="productos.html">Conoce nuestros productos</a></li>
+    <li><a href="capacitaciones.html">Capacitaciones participantes</a></li>
+</ul>
+
+<script>
+function desplegarModulos() {
+    let lista = document.getElementById("listapaginas");
+    lista.classList.toggle("mostrar");
+}
+</script>
+
+
+<p>
+<p>
+<footer>
+        <p>Bachimangos</p>
+        <p>Todos los derechos reservados a Silvana Sarita Garita Valle</p>
+        <p>Contacto: silvanagarita0@gmail.com</p>
+    </footer>
+
+</p></p>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
